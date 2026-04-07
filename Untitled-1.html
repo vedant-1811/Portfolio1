@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liane Cormier | Python Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+    <nav class="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight text-indigo-600">LC</span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-indigo-600 transition">About</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+            </div>
+            <a href="mailto:liane@example.com" class="text-sm font-semibold bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition shadow-sm">
+                Hire Me
+            </a>
+        </div>
+    </nav>
+
+    <header id="about" class="pt-20 pb-16 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 tracking-tight">
+                Liane Cormier
+            </h1>
+            <p class="text-lg md:text-xl text-indigo-600 font-semibold mb-6 uppercase tracking-widest">
+                Aspiring Python Developer
+            </p>
+            <p class="text-slate-600 text-lg mb-10 max-w-xl mx-auto">
+                Specializing in Python automation, SQL integration, and logic-driven development. Currently seeking a Python Internship to solve real-world problems.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#projects" class="bg-slate-900 text-white px-8 py-3 rounded-lg font-bold hover:bg-slate-800 transition">View Projects</a>
+                <a href="#contact" class="bg-white border border-slate-200 text-slate-700 px-8 py-3 rounded-lg font-bold hover:bg-slate-50 transition">Contact Info</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="skills" class="py-16 bg-white border-y border-slate-200 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold mb-12 text-center text-slate-800 underline decoration-indigo-500 underline-offset-8">Technical Expertise</h2>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-indigo-200 transition text-center">
+                    <i class="fab fa-python text-3xl text-indigo-600 mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Python</h3>
+                    <p class="text-xs text-slate-500 mt-2">Scripting & Logic</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-indigo-200 transition text-center">
+                    <i class="fas fa-database text-3xl text-indigo-600 mb-4"></i>
+                    <h3 class="font-bold text-slate-900">SQL</h3>
+                    <p class="text-xs text-slate-500 mt-2">Data Management</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-indigo-200 transition text-center">
+                    <i class="fab fa-java text-3xl text-indigo-600 mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Java</h3>
+                    <p class="text-xs text-slate-500 mt-2">Core Programming</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:border-indigo-200 transition text-center">
+                    <i class="fas fa-bug text-3xl text-indigo-600 mb-4"></i>
+                    <h3 class="font-bold text-slate-900">Debugging</h3>
+                    <p class="text-xs text-slate-500 mt-2">Problem Solving</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900">Selected Work</h2>
+                    <p class="text-slate-500 mt-2 italic">A showcase of my recent Python projects</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-indigo-500/5 transition duration-300">
+                    <div class="p-8">
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest">Web Scraping</span>
+                        <h3 class="text-xl font-bold mt-2 mb-4 text-slate-900">Automated Market Scraper</h3>
+                        <p class="text-slate-600 mb-6">Built a Python script utilizing BeautifulSoup to monitor price drops across e-commerce platforms[cite: 280, 281].</p>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-md">Python</span>
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-md">Automation</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-3xl border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-indigo-500/5 transition duration-300">
+                    <div class="p-8">
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest">Database Tools</span>
+                        <h3 class="text-xl font-bold mt-2 mb-4 text-slate-900">Inventory Tracker API</h3>
+                        <p class="text-slate-600 mb-6">A backend system using SQL and Python to track stock levels and alert users on low inventory.</p>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-md">SQL</span>
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-md">Backend</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white pt-20 pb-10 px-6 text-center">
+        <div class="max-w-xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+            <p class="text-slate-400 mb-10">I am available for summer internship opportunities starting in 2026.</p>
+            
+            <div class="flex flex-col items-center space-y-4 mb-16">
+                <a href="mailto:liane@example.com" class="text-xl hover:text-indigo-400 transition underline underline-offset-8 decoration-slate-700">liane@example.com</a>
+                <p class="text-slate-500">220-555-0122 | Des Moines, IA [cite: 243, 245]</p>
+            </div>
+
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="https://LinkedIn.com" class="text-slate-400 hover:text-white transition text-2xl"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-slate-400 hover:text-white transition text-2xl"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="text-xs text-slate-600">© 2026 Liane Cormier. Portfolio developed for Python Internship applications.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
